@@ -5,6 +5,7 @@ public class person {
     int age ;
     String address;
     int num;
+    String email;
     static String Name1="Ram";
     void walk(){
         System.out.println(this);
