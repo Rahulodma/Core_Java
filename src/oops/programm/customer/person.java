@@ -6,6 +6,7 @@ public class person {
     String address;
     int num;
     String email;
+    String Phone_no;
     static String Name1="Ram";
     void walk(){
         System.out.println(this);
