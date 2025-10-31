@@ -12,7 +12,6 @@ public class Main {
         System.out.println(p.name);
         System.out.println(p.age);
         System.out.println(p.address);
-        System.out.println(person.Name1);
         System.out.println(p.num);
     }
 }
